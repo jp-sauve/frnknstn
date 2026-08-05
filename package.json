@@ -2,7 +2,8 @@
   "name": "frnknstn",
   "private": true,
   "version": "0.0.0",
-  "packageManager": "pnpm",
+  "packageManager": "pnpm@11.17.0",
+  "type": "module",
   "workspaces": [
     "packages/*",
     "tooling/*",
@@ -13,5 +14,9 @@
     "test": "turbo run test",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "@frnknstn/eslint-config": "workspace:*",
+    "turbo": "^2.10.8"
   }
 }
