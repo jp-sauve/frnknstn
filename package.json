@@ -1,0 +1,17 @@
+{
+  "name": "frnknstn",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm",
+  "workspaces": [
+    "packages/*",
+    "tooling/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck"
+  }
+}
