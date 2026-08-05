@@ -1,9 +1,12 @@
+const js = require('@eslint/js');
+const tseslint = require('typescript-eslint');
+
 module.exports = [
-  require('@eslint/js').configs.recommended,
-  require('eslint-plugin-@typescript-eslint').configs.recommended,
+  js.configs.recommended,
+  ...tseslint.configs.recommended,
   {
     rules: {
-      '@typescript-eslint/no-unused-vars': ['error', { 'varsIgnorePattern': '^_' }]
-    }
-  }
+      '@typescript-eslint/no-unused-vars': ['error', { varsIgnorePattern: '^_' }],
+    },
+  },
 ];

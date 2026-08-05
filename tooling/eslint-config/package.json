@@ -1,6 +1,10 @@
 {
   "name": "@frnknstn/eslint-config",
   "private": true,
-  "version": "0.0.0",
-  "main": "index.js"
+  "version": "0.0.1",
+  "main": "index.js",
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "typescript-eslint": "^8.66.0"
+  }
 }

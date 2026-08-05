@@ -8,12 +8,11 @@ Criteria, check its box below, and commit both the code and this file together.
 full entry in [mvp-implementation-plan.md](mvp-implementation-plan.md). Do not
 skip ahead — later steps assume earlier ones are done exactly as specified.
 
-_Last updated: 2026-08-04 — initial plan created, no implementation started._
+_Last updated: 2026-08-05 — Phase 0 and Phase 1 (steps 0.1–1.5) implemented._
 
 ## Phase 0 — Tooling & Scaffolding
 
 - [x] 0.1 — Initialize monorepo root
-- [ ] 0.2 — Shared TypeScript config package
 - [x] 0.2 — Shared TypeScript config package
 - [x] 0.3 — Shared ESLint + Prettier config
 - [x] 0.4 — Vitest workspace base config
@@ -21,11 +20,11 @@ _Last updated: 2026-08-04 — initial plan created, no implementation started._
 
 ## Phase 1 — Runtime Core Foundations
 
-- [ ] 1.1 — Core primitives: errors, ServiceToken
-- [ ] 1.2 — ServiceRegistry implementation
-- [ ] 1.3 — Module Registry + ModuleInstance state
-- [ ] 1.4 — Dependency resolution algorithm
-- [ ] 1.5 — RuntimeContext + createRuntime skeleton (manual modules)
+- [x] 1.1 — Core primitives: errors, ServiceToken
+- [x] 1.2 — ServiceRegistry implementation
+- [x] 1.3 — Module Registry + ModuleInstance state
+- [x] 1.4 — Dependency resolution algorithm
+- [x] 1.5 — RuntimeContext + createRuntime skeleton (manual modules)
 
 ## Phase 2 — Manifest & Configuration
 
@@ -76,7 +75,7 @@ _Last updated: 2026-08-04 — initial plan created, no implementation started._
 
 ---
 
-**Total**: 0 / 39 steps complete.
+**Total**: 10 / 39 steps complete.
 
 Once all 39 steps are checked, the MVP defined in
 [mvp-implementation-plan.md](mvp-implementation-plan.md) is complete. Next
